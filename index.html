@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/normalize.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/modal.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -40,7 +41,7 @@
                 <a class="navigation-a" href="#">КОНТАКТЫ</a>
               </li>
               <li class="navigation-li">
-                <a class="navigation-a-1" href="form.html">ЗАБРОНИРОВАТЬ</a>
+                <a class="navigation-a-1" href="#">ЗАБРОНИРОВАТЬ</a>
               </li>
               <li class="phone">
                 <a class="navigation-phone" href="tel:+79283332645"
@@ -50,7 +51,52 @@
                     alt="Телефон"
                   />+7 928 333 26 45
                 </a>
-                <a class="telephone" href="tel:+79283332645">Перезвоните мне</a>
+                <button class="register" type="button" id="openModalBtn">
+                  Регистрация
+                </button>
+                <dialog id="registerModal">
+                  <form id="registerForm" novalidate>
+                    <h2>Регистрация</h2>
+
+                    <label for="name">Имя (обязательно)</label>
+                    <input
+                      type="text"
+                      name="name"
+                      id="name"
+                      required
+                      aria-describedby="nameError"
+                    />
+                    <div id="nameError" class="error-message" hidden></div>
+
+                    <label for="email">Почта (обязательно)</label>
+                    <input
+                      type="email"
+                      name="email"
+                      id="email"
+                      required
+                      aria-describedby="emailError"
+                    />
+                    <div id="emailError" class="error-message" hidden></div>
+
+                    <label for="password">Пароль</label>
+                    <input
+                      type="password"
+                      name="password"
+                      id="password"
+                      minlength="6"
+                      required
+                      aria-describedby="passwordError"
+                    />
+                    <div id="passwordError" class="error-message" hidden></div>
+                    <div class="buttons">
+                      <button type="submit">Отправить</button>
+                      <button type="button" id="togglePassword">
+                        Показать пароль
+                      </button>
+                      <button type="button" id="closeModalBtn">Закрыть</button>
+                    </div>
+                  </form>
+                </dialog>
               </li>
             </ul>
           </nav>
@@ -783,5 +829,6 @@
         квадроциклов в Геленджике
       </p>
     </footer>
+    <script src="public/modal.js"></script>
   </body>
 </html>

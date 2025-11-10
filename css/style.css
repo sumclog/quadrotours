@@ -1263,15 +1263,27 @@ footer {
     max-width: 15rem;
   }
 
-  .telephone {
-    font-size: 1.3rem;
+  .register {
+    font-size: 1.5rem;
     font-weight: 600;
     display: block;
-    padding: 1.2rem 0.9rem;
+    padding: 1.5rem 2.5rem;
     color: white;
     border-radius: 0.9rem;
     background-color: rgba(132, 132, 132);
-    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .register:hover {
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: block;
+    padding: 1.5rem 2.5rem;
+    color: white;
+    border-radius: 0.9rem;
+    background-color: rgba(132, 132, 132);
+    background-color: var(--smain-color);
   }
 
   .zero .logo {
