@@ -1,0 +1,73 @@
+dialog {
+  border: none;
+  border-radius: 10px;
+  padding: 80px;
+  max-width: 500px;
+  width: 90%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+#registerModal h2 {
+  font-size: 3rem;
+}
+
+#registerModal label {
+  font-size: 1.4rem;
+}
+
+input {
+  padding: 1.2rem;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 1.4rem;
+}
+
+input:user-valid {
+  border-color: green;
+}
+
+input:user-invalid {
+  border-color: red;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1rem;
+}
+
+.buttons button {
+  padding: 8px 10px;
+  border: 1px solid #037e8c;
+  border-radius: 8px;
+  background-color: #037e8c;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.buttons button:hover {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #037e8c;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+  min-height: 1em;
+}
