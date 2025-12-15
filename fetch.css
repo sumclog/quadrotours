@@ -1,0 +1,149 @@
+/* style.css */
+
+/* Стили для общего фона и текста */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1,
+h2 {
+  color: #444;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+/* Стили для секций */
+section {
+  background: #f0f0f0;
+  padding-bottom: 20px;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 600px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-bottom: 30px;
+}
+
+.gallery-item {
+  width: 150px;
+  height: 150px;
+  margin: 10px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}
+
+.gallery-item p {
+  text-align: center;
+  margin-top: 5px;
+  font-size: 14px;
+  color: #555;
+}
+
+#refresh {
+  display: block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  background-color: #00a6ff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#refresh:hover {
+  opacity: 0.5;
+}
+
+/* Стили для индикатора загрузки */
+.loader {
+  display: none;
+  border: 16px solid #f3f3f3;
+  border-top: 16px solid #3498db;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 2s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Стили для всплывающего сообщения */
+#toast,
+#temperature-toast {
+  display: none;
+  background-color: #333;
+  color: white;
+  padding: 10px;
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Стили для формы температуры */
+#temperature-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+#temperature-form label {
+  font-weight: bold;
+}
+
+#temperature-form input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#submit-temperature {
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #00a6ff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#submit-temperature:disabled {
+  background-color: #aaa;
+}
+
+#submit-temperature:hover:not(:disabled) {
+  opacity: 0.5;
+}

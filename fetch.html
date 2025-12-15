@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="fetch.css" />
+    <title>fetch</title>
+  </head>
+
+  <body>
+    <h1>Батыров Байэл - Лабораторная работа № 6</h1>
+    <section>
+      <h2>Галерея</h2>
+      <div class="gallery"></div>
+      <button id="refresh">Обновить</button>
+      <div id="toast"></div>
+      <div class="loader"></div>
+    </section>
+    <section>
+      <h2>Температура</h2>
+      <form id="temperature-form">
+        <label for="room-number">Номер аудитории:</label>
+        <input type="text" id="room-number" name="roomNumber" required />
+        <label for="temperature">Температура:</label>
+        <input type="number" id="temperature" name="temperature" required />
+        <button type="submit" id="submit-temperature">Отправить</button>
+      </form>
+      <div id="temperature-toast" style="display: none"></div>
+    </section>
+
+    <script src="images.js"></script>
+    <script src="temp.js"></script>
+  </body>
+</html>
